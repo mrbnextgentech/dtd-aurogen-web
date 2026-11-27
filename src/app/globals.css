@@ -1,0 +1,34 @@
+/* Minimal reset — Auregon theme CSS owns visual design. Do not override theme look. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+/* Next.js mirror root should not add layout chrome */
+.auregon-mirror-root {
+  min-height: 100vh;
+}
+
+/* Hide leftover WP admin / emoji artifacts if any slipped through */
+#wpadminbar {
+  display: none !important;
+}
+
+/*
+  Theme .pxl-loader waits for window "load" + theme.js.
+  In the Next mirror, scripts hydrate after load — force-dismiss once marked.
+*/
+.pxl-loader.is-loaded {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}

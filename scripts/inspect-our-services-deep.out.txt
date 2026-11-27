@@ -1,0 +1,191 @@
+=== BANNER area ===
+H ed0a794 Our Services
+
+=== Features section context ===
+feat data-id 134daf1
+0 div pxl-item--subtitle px-sub-title-default  [ Feature ]
+1 span pxl-item--subtext [ Feature ]
+2 h1 pxl-item--title  style-default highlight Intelligent Features for Exceptional Customer Service
+3 h5 pxl-item--title el-empty Instant Auto Responses
+4 h5 pxl-item--title el-empty Smart Conversations
+5 h5 pxl-item--title el-empty Omnichannel Support
+6 h5 pxl-item--title el-empty Flexible Integrations
+
+=== Icon boxes detail ===
+--- card 0
+<div class="pxl-item--inner"> <a class="pxl-item--link"></a><div class="pxl-item--icon"> <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 27 27" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M21.5173 2.76482L19.1952 5.79859C18.8683 5.54835 18.5203 5.31542 18.1511 5.1023C17.782 4.88917 17.4062 4.70421 17.0261 4.54629L18.4923 1.01834C19.0247 1.23946 19.5488 1.49768 20.0614 1.79365C20.574 2.08961 21.0597 2.41434 21.5173 2.76482ZM15.1212 0.113162C13.9544 -0.
+--- card 1
+<div class="pxl-item--inner"> <a class="pxl-item--link"></a><div class="pxl-item--icon"> <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M27.3648 18.9309C27.2178 18.8354 27.0497 18.7797 26.8761 18.769C26.7026 18.7583 26.5293 18.793 26.3722 18.8699C25.9793 19.0613 25.5457 19.1473 25.1119 19.1199C24.678 19.0924 24.2579 18.9523 23.8907 18.7127C23.5235 18.4731 23.221 18.1417 23.0114 17.7494C22.8018 17.357 22.6919 16.9165 22.6919 16.4686C22.6919
+--- card 2
+<div class="pxl-item--inner"> <a class="pxl-item--link"></a><div class="pxl-item--icon"> <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M19.8915 0C21.8216 0 23.6727 0.766723 25.0374 2.1315C26.4022 3.49628 27.1689 5.34731 27.1689 7.2774V16.6992C27.1689 17.6035 26.808 18.4691 26.1676 19.1056L19.0551 26.1812C18.4187 26.8139 17.5578 27.169 16.6604 27.1689H7.2774C5.34731 27.1689 3.49628 26.4022 2.1315 25.0374C0.766723 23.6727 0 21.8216 0 19.891
+--- card 3
+<div class="pxl-item--inner"> <a class="pxl-item--link"></a><div class="pxl-item--icon"> <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M10.1823 2.32112C11.3067 1.6597 12.7056 1.67851 13.8118 2.3699L19.7245 6.0653C19.8865 6.16654 20.0921 6.16666 20.2541 6.06558L26.1655 2.37962C27.8307 1.34131 29.9883 2.53862 29.9883 4.50102V24.3644C29.9883 25.3328 29.4291 26.214 28.5527 26.6264L21.6137 29.8918C20.537
+--- card 4
+<div class="pxl-item--inner"><div class="pxl-item--meta"><h5 class="pxl-item--title el-empty"> <a> Call us </a></h5><div class="pxl-item--description el-empty"><a href="tel:+91 6292226351">+91 6292226351</a></div></div></div>
+--- card 5
+<div class="pxl-item--inner"><div class="pxl-item--meta"><h5 class="pxl-item--title el-empty"> <a> Email us </a></h5><div class="pxl-item--description el-empty"><a href="mailto:auregon@gmail.com">auregon@gmail.com</a></div></div></div>
+
+=== Service grid cards HTML ===
+card count candidates 7
+0 https://auregon.bravisthemes.com/service/advanced-ai-analytics-for-insights/
+  title: Ai saas
+  desc: 
+  list: [
+  'Home       MultiPage   Onepage   Ai saas      MultiPage   Onepage   Ai agency      MultiPage   Onepage   Ai Chatbot      MultiPage   Onepage   Ai Consulting      MultiPage   Onepage   Ai Startup     New  MultiPage   Onepage   ai voice generator     New  MultiPage   Onepage   Ai Software      coming soon',
+  'Pages  About Us  Career  FAQs  Gallery Grid  Pricing Plans  Our Team  Team Single  Testimonials  Shop  Our Product  Single Product  Wishlist  Cart  Checkout  My account',
+  'About Us',
+  'Career',
+  'FAQs'
+]
+1 https://auregon.bravisthemes.com/service/advanced-ai-analytics-for-insights/
+  title: Ai saas
+  desc: 
+  list: [
+  'Home       MultiPage   Onepage   Ai saas      MultiPage   Onepage   Ai agency      MultiPage   Onepage   Ai Chatbot      MultiPage   Onepage   Ai Consulting      MultiPage   Onepage   Ai Startup     New  MultiPage   Onepage   ai voice generator     New  MultiPage   Onepage   Ai Software      coming soon',
+  'Pages  About Us  Career  FAQs  Gallery Grid  Pricing Plans  Our Team  Team Single  Testimonials  Shop  Our Product  Single Product  Wishlist  Cart  Checkout  My account',
+  'About Us',
+  'Career',
+  'FAQs'
+]
+2 https://auregon.bravisthemes.com/service/advanced-ai-analytics-for-insights/
+  title: 
+  desc: 
+  list: []
+3 https://auregon.bravisthemes.com/service/strategic-ai-roadmap-development/
+  title: Strategic AI Roadmap Development
+  desc: 
+  list: [
+  'Assess business needs and opportunities',
+  'Define achievable milestones',
+  'Align AI initiatives with long-term strategy',
+  'Assess business needs and opportunities',
+  'Define achievable milestones'
+]
+4 https://auregon.bravisthemes.com/service/strategic-ai-roadmap-development/
+  title: Strategic AI Roadmap Development
+  desc: 
+  list: [
+  'Assess business needs and opportunities',
+  'Define achievable milestones',
+  'Align AI initiatives with long-term strategy',
+  'Assess business needs and opportunities',
+  'Define achievable milestones'
+]
+5 https://auregon.bravisthemes.com/service/strategic-ai-roadmap-development/
+  title: Strategic AI Roadmap Development
+  desc: 
+  list: [
+  'Assess business needs and opportunities',
+  'Define achievable milestones',
+  'Align AI initiatives with long-term strategy',
+  'Assess business needs and opportunities',
+  'Define achievable milestones'
+]
+6 https://auregon.bravisthemes.com/service/strategic-ai-roadmap-development/
+  title: Strategic AI Roadmap Development
+  desc: 
+  list: [
+  'Assess business needs and opportunities',
+  'Define achievable milestones',
+  'Align AI initiatives with long-term strategy',
+  'Assess business needs and opportunities',
+  'Define achievable milestones'
+]
+7 https://auregon.bravisthemes.com/service/strategic-ai-roadmap-development/
+  title: Strategic AI Roadmap Development
+  desc: 
+  list: [
+  'Assess business needs and opportunities',
+  'Define achievable milestones',
+  'Align AI initiatives with long-term strategy',
+  'Assess business needs and opportunities',
+  'Define achievable milestones'
+]
+8 https://auregon.bravisthemes.com/service/strategic-ai-roadmap-development/
+  title: Strategic AI Roadmap Development
+  desc: 
+  list: [
+  'Assess business needs and opportunities',
+  'Define achievable milestones',
+  'Align AI initiatives with long-term strategy',
+  'Assess business needs and opportunities',
+  'Define achievable milestones'
+]
+9 https://auregon.bravisthemes.com/service/strategic-ai-roadmap-development/
+  title: Strategic AI Roadmap Development
+  desc: 
+  list: [
+  'Assess business needs and opportunities',
+  'Define achievable milestones',
+  'Align AI initiatives with long-term strategy',
+  'Assess business needs and opportunities',
+  'Define achievable milestones'
+]
+10 https://auregon.bravisthemes.com/service/seamless-ai-integration-and-intelligent-automation/
+  title: Seamless AI Integration and Intelligent Automation
+  desc: 
+  list: [
+  'Process automation',
+  'Data-driven decision-making',
+  'Smooth technology adoption',
+  'Process automation',
+  'Data-driven decision-making'
+]
+11 https://auregon.bravisthemes.com/service/seamless-ai-integration-and-intelligent-automation/
+  title: Seamless AI Integration and Intelligent Automation
+  desc: 
+  list: [
+  'Process automation',
+  'Data-driven decision-making',
+  'Smooth technology adoption',
+  'Process automation',
+  'Data-driven decision-making'
+]
+12 https://auregon.bravisthemes.com/service/seamless-ai-integration-and-intelligent-automation/
+  title: Seamless AI Integration and Intelligent Automation
+  desc: 
+  list: [
+  'Process automation',
+  'Data-driven decision-making',
+  'Smooth technology adoption',
+  'Process automation',
+  'Data-driven decision-making'
+]
+
+=== Process HTML ===
+0 <div class="pxl-item--inner"><div class="pxl-item--step"> Step 1</div><h4 class="pxl-item--title el-empty">Discover &amp; Assess</h4><div class="pxl-item--description el-empty">Map goals, data, and current workflows to spot high-impact AI opportunities and quick wins.</div></div>
+1 <div class="pxl-item--inner"><div class="pxl-item--step"> Step 2</div><h4 class="pxl-item--title el-empty">Design Strategy</h4><div class="pxl-item--description el-empty">Prioritize use cases, choose architecture &amp; models, define KPIs, roadmap, and risks.</div></div>
+2 <div class="pxl-item--inner"><div class="pxl-item--step"> Step 3</div><h4 class="pxl-item--title el-empty">Implement &amp; Integrate</h4><div class="pxl-item--description el-empty">Build MVPs, connect data sources, harden security, and validate with real users.</div></div>
+3 <div class="pxl-item--inner"><div class="pxl-item--step"> Step 4</div><h4 class="pxl-item--title el-empty">Optimize &amp; Support</h4><div class="pxl-item--description el-empty">Monitor performance, fine-tune models, train teams, and provide ongoing SLA support.</div></div>
+
+=== Pricing HTML ===
+--- pricing 0
+<div class="content-inner"><div class="pxl-pricing-bg"> <svg class="pxl-pricing-bg-icon" width="262" height="286" viewBox="0 0 262 286" fill="none" xmlns="http://www.w3.org/2000/svg"> <mask id="mask0_4_19108" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="47" y="-102" width="328" height="340"> <g clip-path="url(#clip0_4_19108)"> <path fill-rule="evenodd" clip-rule="evenodd" d="M215.342 -20.8768C213.87 -25.8756 212.75 -30.9876 211.98 -36.2128V-51.2837C241.269 -50.9611 267.88 -39.4738 287.756 -20.8768H215.342ZM205.935 -20.8768C207.48 -25.9621 208.65 -31.1645 209.445 -36.4839V-51.2837C180.155 -50.9611 153.545 -39.4738 133.67 -20.8768H205.935ZM131.926 -18.3423H205.13C204.068 -15.1309 202.853 -11.9669 201.487 -8.85052C195.63 4.94336 187.635 16.9724 177.505 27.2367L131.926 -18.3423ZM128.342 -20.8768H87.7906V-18.3423H127.498C107.885 2.09498 95.7283 29.7423 95.4 60.2272H47.2383V62.7615H95
+--- pricing 1
+<div class="content-inner"><div class="pxl-pricing-bg"> <svg class="pxl-pricing-bg-icon" width="262" height="286" viewBox="0 0 262 286" fill="none" xmlns="http://www.w3.org/2000/svg"> <mask id="mask0_4_19108" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="47" y="-102" width="328" height="340"> <g clip-path="url(#clip0_4_19108)"> <path fill-rule="evenodd" clip-rule="evenodd" d="M215.342 -20.8768C213.87 -25.8756 212.75 -30.9876 211.98 -36.2128V-51.2837C241.269 -50.9611 267.88 -39.4738 287.756 -20.8768H215.342ZM205.935 -20.8768C207.48 -25.9621 208.65 -31.1645 209.445 -36.4839V-51.2837C180.155 -50.9611 153.545 -39.4738 133.67 -20.8768H205.935ZM131.926 -18.3423H205.13C204.068 -15.1309 202.853 -11.9669 201.487 -8.85052C195.63 4.94336 187.635 16.9724 177.505 27.2367L131.926 -18.3423ZM128.342 -20.8768H87.7906V-18.3423H127.498C107.885 2.09498 95.7283 29.7423 95.4 60.2272H47.2383V62.7615H95
+
+=== Pricing left ===
+id undefined
+
+=== CTA ===
+0 h1 Connect with Us to Explore Chatbot Solutions
+1 p Our experts are here to answer your questions and help you find the right.
+2 li Get Expert Guidance
+3 a Get Expert Guidance
+4 li Tailored Solutions
+5 a Tailored Solutions
+6 li Quick Support Service
+7 a Quick Support Service
+8 a Start Free Trial
+9 a View All Services
+10 a 
+11 p Unlock performance with data-driven campaigns, creative storytelling, and impactful branding
+12 a 
+13 a 
+14 a 
+15 a 
+16 li What We Offer
+17 a What We Offer
+18 li Case Studies
+19 a Case Studies
+20 li Blog & Insights

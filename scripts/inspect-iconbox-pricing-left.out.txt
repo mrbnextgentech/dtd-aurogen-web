@@ -1,0 +1,39 @@
+=== icon 0
+<div class="pxl-item--inner"> <a class="pxl-item--link"></a><div class="pxl-item--icon"> [svg]</div><h5 class="pxl-item--title el-empty">Instant Auto Responses</h5><div class="pxl-item--desc">We deliver tailored marketing solutions designed to scale your brand and drive measurable results</div></div>
+=== icon 1
+<div class="pxl-item--inner"> <a class="pxl-item--link"></a><div class="pxl-item--icon"> [svg]</div><h5 class="pxl-item--title el-empty">Smart Conversations</h5><div class="pxl-item--desc">Deliver AI-powered conversations that are natural, engaging, and tailored to meet customer needs effectively.</div></div>
+=== icon 2
+<div class="pxl-item--inner"> <a class="pxl-item--link"></a><div class="pxl-item--icon"> [svg]</div><h5 class="pxl-item--title el-empty">Omnichannel Support</h5><div class="pxl-item--desc">Provide seamless customer experiences across websites, social media, and messaging apps with one unified chatbot.</div></div>
+=== icon 3
+<div class="pxl-item--inner"> <a class="pxl-item--link"></a><div class="pxl-item--icon"> [svg]</div><h5 class="pxl-item--title el-empty">Flexible Integrations</h5><div class="pxl-item--desc">Easily connect your chatbot with CRM, ERP, e-commerce, and other tools to streamline business operations</div></div>
+
+=== pricing feature html ===
+--- 0
+<div class="is-active d-flex"><div class="content"> <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"> <circle cx="12" cy="12" r="12" fill="var(--primary-color)"></circle> <path d="M16.6654 8.75L10.2487 15.625L7.33203 12.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </svg> Essential chatbot features for FAQs</div></div><div class="is-active d-flex"><div class="content"> <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"> <circle cx="12" cy="12" r="12" fill="var(--primary-color)"></circle> <path d="M16.6654 8.75L10.2487 15.625L7.33203 12.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </svg> Up to 2,000 messages/month<
+price html:  $ 4,200 <span class="time"> / Monthly </span>
+--- 1
+<div class="is-active d-flex"><div class="content"> <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"> <circle cx="12" cy="12" r="12" fill="var(--primary-color)"></circle> <path d="M16.6654 8.75L10.2487 15.625L7.33203 12.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </svg> All Basic features included</div></div><div class="is-active d-flex"><div class="content"> <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"> <circle cx="12" cy="12" r="12" fill="var(--primary-color)"></circle> <path d="M16.6654 8.75L10.2487 15.625L7.33203 12.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </svg> Smart AI chatbot with NLP &amp; aut
+price html:  $ 10,500 <span class="time"> / Monthly </span>
+
+=== only pay by data-id ===
+found 1 [ Pricing ] Only pay for what you use
+45931d0 [ Pricing ] Only pay for what you useOur pricing is carefully designed to scale with your brand and deliver measurable r
+c0b2ea5 [ Pricing ] Only pay for what you use
+e21efe6 Our pricing is carefully designed to scale with your brand and deliver measurable results. Each plan is structured to ma
+be2277f Model Fine-Tuning for Better Results Embedding Models for Semantic Understanding InstructGPT: Aligned with Human Intent 
+61c69f6 Get started
+599a7e1 Basic Ideal for small businesses starting with AI-powered customer support. $ 4,200 / Monthly Chosse this plan 2 team se
+4821ac6 Basic Ideal for small businesses starting with AI-powered customer support. $ 4,200 / Monthly Chosse this plan 2 team se
+a30eb67 Most popular Preminum Perfect for businesses needing advanced, multi channel chatbot automation. $ 10,500 / Monthly Chos
+
+=== lists near pricing left ===
+
+=== Explore more near features ===
+https://auregon.bravisthemes.com/contact/ near 55d5807
+https://auregon.bravisthemes.com/our-services/ near 3483bc1
+
+=== service card full text sample ===
+classes pxl-grid-item pxl-flipbox col-xl-6 col-lg-6 col-md-6 col-sm-12 col-12 col-xxl-4 cost-roi
+Strategic AI Roadmap Development We help you build a clear, actionable AI roadmap aligned with your business goals. Assess business needs and opportunities Define achievable milestones Align AI initiatives with long-term strategy Strategic AI Roadmap Development We help you build a clear, actionable AI roadmap aligned with your business goals. Assess business needs and opportunities Define achieva
+--- html content area ---
+<div class="pxl-post-content-inner"><div class="pxl-post-icon-wrap"><div class="pxl-post--icon"> <img loading="lazy" decoding="async" width="31" height="30" src="https://auregon.bravisthemes.com/wp-content/uploads/2025/11/icon-service6.svg" class="attachment-full" alt=""></div></div><h4 class="pxl-post--title title-hover-line"><a href="https://auregon.bravisthemes.com/service/strategic-ai-roadmap-development/">Strategic AI Roadmap Development</a></h4></div><div class="pxl-post--content"> We help you build a clear, actionable AI roadmap aligned with your business goals.</div><ul class="multi-text"><li class="box-multi"> Assess business needs and opportunities</li><li class="box-multi"> Define achievable milestones</li><li class="box-multi"> Align AI initiatives with long-term strategy</li></ul><div class="pxl-post--featured "> <a href="https://auregon.bravisthemes.com/service/strategic-ai-roadmap-development/"> <img loading="lazy" decoding="async" width="600" height="450" src="https://auregon.bravisthemes.com/wp-content/uploads/2025/11/service6.gif" class="attachment-full" alt=""> </a><div class="pxl-post--button"> <a class="btn--readmore" href="https://auregon.bravisthemes.com/serv

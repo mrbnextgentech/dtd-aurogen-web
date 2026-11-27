@@ -1,0 +1,192 @@
+.pxl-voice-generator-wrapper {
+    --accent: var(--accent-color, #e85c2b);
+    --card: var(--card-bg, #f5f2eb);
+    --border: var(--border-color, rgba(255, 255, 255, 0.25));
+    --text-dark: #1a1916;
+    --text-light: #f5f2eb;
+    --text-muted: #6b6760;
+    position: relative;
+    width: 100%;
+    height: 100%;
+
+    .pxl-voice-generator {
+        position: sticky;
+        top: 98px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 0;
+    }
+
+    .widget-grid {
+        display: grid;
+        grid-template-columns: 1fr 60px;
+        gap: 38px;
+        width: 100%;
+        max-width: 660px;
+        position: relative;
+
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+            max-width: 100%;
+        }
+    }
+
+    .steps-content {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .waveform-bg {
+        position: absolute;
+        bottom: 50%;
+        left: 0;
+        width: 100%;
+        height: 100px;
+        z-index: 1;
+        opacity: 0.1;
+        pointer-events: none;
+        color: var(--accent);
+        transform: translateY(50%);
+    }
+
+    .step-item {
+        border-bottom: 1px solid var(--border);
+        padding: 38px 40px;
+        transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        position: relative;
+        z-index: 2;
+
+        @media (max-width: 1200px) {
+            padding: 20px 25px;
+        }
+
+        @media (max-width: 1200px) {
+            padding: 20px;
+            background: var(--card);
+            border-radius: 20px;
+            border-bottom: none;
+            margin-bottom: 20px;
+            box-shadow: 0 1px 15.9px 0 rgba(153, 153, 153, 0.4);
+
+            .step-title {
+                color: var(--text-dark);
+                opacity: 1;
+                margin-bottom: 10px;
+            }
+
+            .step-description {
+                max-height: none;
+                opacity: 1;
+            }
+        }
+
+        &.active {
+            background: var(--card);
+            border-radius: 20px;
+            padding: 45px 40px 35px;
+            border-bottom: none;
+            box-shadow: 0 1px 15.9px 0 rgba(153, 153, 153, 0.3);
+            z-index: 10;
+
+            @media (max-width: 1200px) {
+                padding: 20px 25px;
+            }
+
+            @media (max-width: 767px) {
+                padding: 20px;
+                box-shadow: 0 1px 15.9px 0 rgba(153, 153, 153, 0.4);
+            }
+
+            .step-title {
+                color: var(--text-dark);
+                opacity: 1;
+                margin-bottom: 14px;
+            }
+
+            .step-description {
+                max-height: 800px;
+                opacity: 1;
+            }
+        }
+    }
+
+    .step-title {
+        font-size: 23px;
+        font-weight: 600;
+        color: var(--text-light);
+        transition: all 0.3s;
+        margin: 0;
+
+        @media (max-width: 1200px) {
+            font-size: 20px;
+        }
+    }
+
+    .step-description {
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: all 0.5s ease;
+        color: var(--text-muted);
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .step-list {
+        list-style: none;
+        padding: 0;
+        margin: 23px 0 0 0;
+
+        li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+            font-weight: 500;
+
+            svg {
+                width: 16px;
+                height: 16px;
+                fill: var(--accent);
+                flex-shrink: 0;
+            }
+        }
+    }
+
+    .indicators {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 7px;
+
+        @media (max-width: 1200px) {
+            display: none;
+        }
+    }
+
+    .dot {
+        width: 42px;
+        height: 59px;
+        border-radius: 48px;
+        background: rgba(255, 255, 255, 0.25);
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 17px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.3s;
+        border: 1px solid transparent;
+
+        &.active {
+            background: #fff;
+            color: #000;
+        }
+    }
+}

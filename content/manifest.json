@@ -1,0 +1,961 @@
+{
+  "origin": "https://auregon.bravisthemes.com",
+  "count": 159,
+  "pages": [
+    {
+      "path": "/",
+      "slug": "index.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "index.json"
+    },
+    {
+      "path": "/404/",
+      "slug": "404.json",
+      "title": "Page not found – Auregon",
+      "file": "404.json"
+    },
+    {
+      "path": "/about-us/",
+      "slug": "about-us.json",
+      "title": "About Us – Auregon",
+      "file": "about-us.json"
+    },
+    {
+      "path": "/ai-consultancy/",
+      "slug": "ai-consultancy.json",
+      "title": "DigiTechDev | Digital Services — AI Consultancy",
+      "file": "ai-consultancy.json"
+    },
+    {
+      "path": "/ai-software/",
+      "slug": "ai-software.json",
+      "title": "Home Ai Software – Auregon",
+      "file": "ai-software.json"
+    },
+    {
+      "path": "/author/admin/",
+      "slug": "author__admin.json",
+      "title": "Andrew – Auregon",
+      "file": "author__admin.json"
+    },
+    {
+      "path": "/blog-grid/",
+      "slug": "blog-grid.json",
+      "title": "Blog Grid – Auregon",
+      "file": "blog-grid.json"
+    },
+    {
+      "path": "/blog-standard/",
+      "slug": "blog-standard.json",
+      "title": "Blog Standard – Auregon",
+      "file": "blog-standard.json"
+    },
+    {
+      "path": "/career/",
+      "slug": "career.json",
+      "title": "Career – Auregon",
+      "file": "career.json"
+    },
+    {
+      "path": "/cart/",
+      "slug": "cart.json",
+      "title": "Cart – Auregon",
+      "file": "cart.json"
+    },
+    {
+      "path": "/category/ai-strategy/",
+      "slug": "category__ai-strategy.json",
+      "title": "AI Strategy – Auregon",
+      "file": "category__ai-strategy.json"
+    },
+    {
+      "path": "/category/automation/",
+      "slug": "category__automation.json",
+      "title": "Automation – Auregon",
+      "file": "category__automation.json"
+    },
+    {
+      "path": "/category/business-growth/",
+      "slug": "category__business-growth.json",
+      "title": "Business Growth – Auregon",
+      "file": "category__business-growth.json"
+    },
+    {
+      "path": "/category/chatbots/",
+      "slug": "category__chatbots.json",
+      "title": "Chatbots – Auregon",
+      "file": "category__chatbots.json"
+    },
+    {
+      "path": "/category/consulting/",
+      "slug": "category__consulting.json",
+      "title": "Consulting – Auregon",
+      "file": "category__consulting.json"
+    },
+    {
+      "path": "/checkout/",
+      "slug": "checkout.json",
+      "title": "Cart – Auregon",
+      "file": "checkout.json"
+    },
+    {
+      "path": "/contact/",
+      "slug": "contact.json",
+      "title": "Contact – Auregon",
+      "file": "contact.json"
+    },
+    {
+      "path": "/creative-team/",
+      "slug": "creative-team.json",
+      "title": "Creative team – Auregon",
+      "file": "creative-team.json"
+    },
+    {
+      "path": "/faqs/",
+      "slug": "faqs.json",
+      "title": "Faqs – Auregon",
+      "file": "faqs.json"
+    },
+    {
+      "path": "/from-support-to-sales-expanding-the-role-of-chatbots-for-business-growth/",
+      "slug": "from-support-to-sales-expanding-the-role-of-chatbots-for-business-growth.json",
+      "title": "From Support to Sales: Expanding the Role of Chatbots for Business Growth – Auregon",
+      "file": "from-support-to-sales-expanding-the-role-of-chatbots-for-business-growth.json"
+    },
+    {
+      "path": "/gallery-grid/",
+      "slug": "gallery-grid.json",
+      "title": "Gallery Grid – Auregon",
+      "file": "gallery-grid.json"
+    },
+    {
+      "path": "/home-ai-agency-onepage/",
+      "slug": "home-ai-agency-onepage.json",
+      "title": "Home Ai Agency Onepage – Auregon",
+      "file": "home-ai-agency-onepage.json"
+    },
+    {
+      "path": "/home-ai-agency/",
+      "slug": "home-ai-agency.json",
+      "title": "Home Ai Agency – Auregon",
+      "file": "home-ai-agency.json"
+    },
+    {
+      "path": "/home-ai-consulting-onepage/",
+      "slug": "home-ai-consulting-onepage.json",
+      "title": "Home Ai Consulting Onepage – Auregon",
+      "file": "home-ai-consulting-onepage.json"
+    },
+    {
+      "path": "/home-ai-consulting/",
+      "slug": "home-ai-consulting.json",
+      "title": "DigiTechDev | Digital Services — Consulting Layout",
+      "file": "home-ai-consulting.json"
+    },
+    {
+      "path": "/home-ai-saas-onepage/",
+      "slug": "home-ai-saas-onepage.json",
+      "title": "Home Ai Saas Onepage – Auregon",
+      "file": "home-ai-saas-onepage.json"
+    },
+    {
+      "path": "/home-ai-software-onepage/",
+      "slug": "home-ai-software-onepage.json",
+      "title": "Home Ai Software Onepage – Auregon",
+      "file": "home-ai-software-onepage.json"
+    },
+    {
+      "path": "/home-ai-startup-onepage/",
+      "slug": "home-ai-startup-onepage.json",
+      "title": "Home Ai Startup Onepage – Auregon",
+      "file": "home-ai-startup-onepage.json"
+    },
+    {
+      "path": "/home-ai-startup/",
+      "slug": "home-ai-startup.json",
+      "title": "Home Ai Startup – Auregon",
+      "file": "home-ai-startup.json"
+    },
+    {
+      "path": "/home-ai-voice-generator-onepage/",
+      "slug": "home-ai-voice-generator-onepage.json",
+      "title": "Home Ai Voice Generator Onepage – Auregon",
+      "file": "home-ai-voice-generator-onepage.json"
+    },
+    {
+      "path": "/home-ai-voice-generator/",
+      "slug": "home-ai-voice-generator.json",
+      "title": "Home Ai Voice Generator – Auregon",
+      "file": "home-ai-voice-generator.json"
+    },
+    {
+      "path": "/home-chatbot-onepage/",
+      "slug": "home-chatbot-onepage.json",
+      "title": "Home Chatbot Onepage – Auregon",
+      "file": "home-chatbot-onepage.json"
+    },
+    {
+      "path": "/home-chatbot/",
+      "slug": "home-chatbot.json",
+      "title": "Home Chatbot – Auregon",
+      "file": "home-chatbot.json"
+    },
+    {
+      "path": "/how-startups-can-effectively-leverage-ai-to-scale-faster/",
+      "slug": "how-startups-can-effectively-leverage-ai-to-scale-faster.json",
+      "title": "How Startups Can Effectively Leverage AI to Scale Faster – Auregon",
+      "file": "how-startups-can-effectively-leverage-ai-to-scale-faster.json"
+    },
+    {
+      "path": "/intelligent-ai-chatbots-redefining-modern-customer-engagement/",
+      "slug": "intelligent-ai-chatbots-redefining-modern-customer-engagement.json",
+      "title": "Intelligent AI Chatbots: Redefining Modern Customer Engagement – Auregon",
+      "file": "intelligent-ai-chatbots-redefining-modern-customer-engagement.json"
+    },
+    {
+      "path": "/landing/",
+      "slug": "landing.json",
+      "title": "Landing – Auregon",
+      "file": "landing.json"
+    },
+    {
+      "path": "/leveraging-machine-learning-to-anticipate-customer-needs/",
+      "slug": "leveraging-machine-learning-to-anticipate-customer-needs.json",
+      "title": "Leveraging Machine Learning To Anticipate Customer Needs – Auregon",
+      "file": "leveraging-machine-learning-to-anticipate-customer-needs.json"
+    },
+    {
+      "path": "/multi-channel-chatbots-connecting-with-customers-everywhere/",
+      "slug": "multi-channel-chatbots-connecting-with-customers-everywhere.json",
+      "title": "Multi-Channel Chatbots: Connecting with Customers Everywhere – Auregon",
+      "file": "multi-channel-chatbots-connecting-with-customers-everywhere.json"
+    },
+    {
+      "path": "/multi-channel-chatbots-engaging-customers-everywhere-anytime/",
+      "slug": "multi-channel-chatbots-engaging-customers-everywhere-anytime.json",
+      "title": "Multi-Channel Chatbots: Engaging Customers Everywhere, Anytime – Auregon",
+      "file": "multi-channel-chatbots-engaging-customers-everywhere-anytime.json"
+    },
+    {
+      "path": "/my-account/",
+      "slug": "my-account.json",
+      "title": "Auregon",
+      "file": "my-account.json"
+    },
+    {
+      "path": "/our-projects-2/",
+      "slug": "our-projects-2.json",
+      "title": "Our Projects 2 – Auregon",
+      "file": "our-projects-2.json"
+    },
+    {
+      "path": "/our-projects-3/",
+      "slug": "our-projects-3.json",
+      "title": "Our Projects 3 – Auregon",
+      "file": "our-projects-3.json"
+    },
+    {
+      "path": "/our-projects/",
+      "slug": "our-projects.json",
+      "title": "Our Projects 1 – Auregon",
+      "file": "our-projects.json"
+    },
+    {
+      "path": "/our-services/",
+      "slug": "our-services.json",
+      "title": "Our Services – Auregon",
+      "file": "our-services.json"
+    },
+    {
+      "path": "/portfolio-category/ai-chatbot/",
+      "slug": "portfolio-category__ai-chatbot.json",
+      "title": "AI Chatbot – Auregon",
+      "file": "portfolio-category__ai-chatbot.json"
+    },
+    {
+      "path": "/portfolio-category/data-driven/",
+      "slug": "portfolio-category__data-driven.json",
+      "title": "Data-Driven – Auregon",
+      "file": "portfolio-category__data-driven.json"
+    },
+    {
+      "path": "/portfolio-category/digital-assistant/",
+      "slug": "portfolio-category__digital-assistant.json",
+      "title": "Digital Assistant – Auregon",
+      "file": "portfolio-category__digital-assistant.json"
+    },
+    {
+      "path": "/portfolio-category/productivity/",
+      "slug": "portfolio-category__productivity.json",
+      "title": "Productivity – Auregon",
+      "file": "portfolio-category__productivity.json"
+    },
+    {
+      "path": "/portfolio/advanced-predictive-analytics-solution-for-retail/",
+      "slug": "portfolio__advanced-predictive-analytics-solution-for-retail.json",
+      "title": "Advanced Predictive Analytics Solution – Auregon",
+      "file": "portfolio__advanced-predictive-analytics-solution-for-retail.json"
+    },
+    {
+      "path": "/portfolio/ai-healthcare-assistant-for-patient-support/",
+      "slug": "portfolio__ai-healthcare-assistant-for-patient-support.json",
+      "title": "AI Healthcare Assistant for Patient Support – Auregon",
+      "file": "portfolio__ai-healthcare-assistant-for-patient-support.json"
+    },
+    {
+      "path": "/portfolio/ai-powered-customer-support-platform/",
+      "slug": "portfolio__ai-powered-customer-support-platform.json",
+      "title": "AI-Powered Customer Support Platform – Auregon",
+      "file": "portfolio__ai-powered-customer-support-platform.json"
+    },
+    {
+      "path": "/portfolio/all-in-one-ai-customer-support-platform-for-instant/",
+      "slug": "portfolio__all-in-one-ai-customer-support-platform-for-instant.json",
+      "title": "All-in-One AI Customer Support Platform – Auregon",
+      "file": "portfolio__all-in-one-ai-customer-support-platform-for-instant.json"
+    },
+    {
+      "path": "/portfolio/corporate-hr-chatbot-for-employee-services/",
+      "slug": "portfolio__corporate-hr-chatbot-for-employee-services.json",
+      "title": "Corporate HR Chatbot for Employee Services – Auregon",
+      "file": "portfolio__corporate-hr-chatbot-for-employee-services.json"
+    },
+    {
+      "path": "/portfolio/e-commerce-chatbot-for-online-shopping/",
+      "slug": "portfolio__e-commerce-chatbot-for-online-shopping.json",
+      "title": "E-commerce Chatbot for Online Shopping – Auregon",
+      "file": "portfolio__e-commerce-chatbot-for-online-shopping.json"
+    },
+    {
+      "path": "/portfolio/smart-workflow-automation-platform-for-growing-smes/",
+      "slug": "portfolio__smart-workflow-automation-platform-for-growing-smes.json",
+      "title": "Smart Workflow Automation Platform – Auregon",
+      "file": "portfolio__smart-workflow-automation-platform-for-growing-smes.json"
+    },
+    {
+      "path": "/pricing-plans/",
+      "slug": "pricing-plans.json",
+      "title": "Pricing plans – Auregon",
+      "file": "pricing-plans.json"
+    },
+    {
+      "path": "/product-category/architecture/",
+      "slug": "product-category__architecture.json",
+      "title": "Architecture – Auregon",
+      "file": "product-category__architecture.json"
+    },
+    {
+      "path": "/product-category/background/",
+      "slug": "product-category__background.json",
+      "title": "Background – Auregon",
+      "file": "product-category__background.json"
+    },
+    {
+      "path": "/product-category/characters/",
+      "slug": "product-category__characters.json",
+      "title": "Characters – Auregon",
+      "file": "product-category__characters.json"
+    },
+    {
+      "path": "/product-category/cosmic/",
+      "slug": "product-category__cosmic.json",
+      "title": "Cosmic – Auregon",
+      "file": "product-category__cosmic.json"
+    },
+    {
+      "path": "/product-category/digital-images/",
+      "slug": "product-category__digital-images.json",
+      "title": "Digital images – Auregon",
+      "file": "product-category__digital-images.json"
+    },
+    {
+      "path": "/product-category/graphic/",
+      "slug": "product-category__graphic.json",
+      "title": "Graphic – Auregon",
+      "file": "product-category__graphic.json"
+    },
+    {
+      "path": "/product-category/landscape/",
+      "slug": "product-category__landscape.json",
+      "title": "Landscape – Auregon",
+      "file": "product-category__landscape.json"
+    },
+    {
+      "path": "/product-category/portrait/",
+      "slug": "product-category__portrait.json",
+      "title": "Portrait – Auregon",
+      "file": "product-category__portrait.json"
+    },
+    {
+      "path": "/product-tag/art/",
+      "slug": "product-tag__art.json",
+      "title": "Art – Auregon",
+      "file": "product-tag__art.json"
+    },
+    {
+      "path": "/product-tag/character/",
+      "slug": "product-tag__character.json",
+      "title": "Character – Auregon",
+      "file": "product-tag__character.json"
+    },
+    {
+      "path": "/product-tag/creative/",
+      "slug": "product-tag__creative.json",
+      "title": "Creative – Auregon",
+      "file": "product-tag__creative.json"
+    },
+    {
+      "path": "/product-tag/portrait/",
+      "slug": "product-tag__portrait.json",
+      "title": "Portrait – Auregon",
+      "file": "product-tag__portrait.json"
+    },
+    {
+      "path": "/product/ai-concept-marketing-visual/",
+      "slug": "product__ai-concept-marketing-visual.json",
+      "title": "AI Concept Marketing Visual – Auregon",
+      "file": "product__ai-concept-marketing-visual.json"
+    },
+    {
+      "path": "/product/cyberpunk-street-market/",
+      "slug": "product__cyberpunk-street-market.json",
+      "title": "Cyberpunk Street Market – Auregon",
+      "file": "product__cyberpunk-street-market.json"
+    },
+    {
+      "path": "/product/digital-watercolor-flowers/",
+      "slug": "product__digital-watercolor-flowers.json",
+      "title": "Digital Watercolor Flowers – Auregon",
+      "file": "product__digital-watercolor-flowers.json"
+    },
+    {
+      "path": "/product/futuristic-cityscape-skyline/",
+      "slug": "product__futuristic-cityscape-skyline.json",
+      "title": "Futuristic Cityscape Skyline – Auregon",
+      "file": "product__futuristic-cityscape-skyline.json"
+    },
+    {
+      "path": "/product/isometric-smart-city-test/",
+      "slug": "product__isometric-smart-city-test.json",
+      "title": "Isometric Smart City test – Auregon",
+      "file": "product__isometric-smart-city-test.json"
+    },
+    {
+      "path": "/product/isometric-smart-city/",
+      "slug": "product__isometric-smart-city.json",
+      "title": "Isometric Smart City – Auregon",
+      "file": "product__isometric-smart-city.json"
+    },
+    {
+      "path": "/product/minimalist-abstract-shapes/",
+      "slug": "product__minimalist-abstract-shapes.json",
+      "title": "Minimalist Abstract Shapes – Auregon",
+      "file": "product__minimalist-abstract-shapes.json"
+    },
+    {
+      "path": "/product/mystical-fantasy-forest/",
+      "slug": "product__mystical-fantasy-forest.json",
+      "title": "Mystical Fantasy Forest – Auregon",
+      "file": "product__mystical-fantasy-forest.json"
+    },
+    {
+      "path": "/product/space-nebula-artwork/",
+      "slug": "product__space-nebula-artwork.json",
+      "title": "Space Nebula Artwork – Auregon",
+      "file": "product__space-nebula-artwork.json"
+    },
+    {
+      "path": "/product/vintage-film-poster-style/",
+      "slug": "product__vintage-film-poster-style.json",
+      "title": "Vintage Film Poster Style – Auregon",
+      "file": "product__vintage-film-poster-style.json"
+    },
+    {
+      "path": "/pxl-template/footer-ai-agency/",
+      "slug": "pxl-template__footer-ai-agency.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__footer-ai-agency.json"
+    },
+    {
+      "path": "/pxl-template/footer-ai-consulting/",
+      "slug": "pxl-template__footer-ai-consulting.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__footer-ai-consulting.json"
+    },
+    {
+      "path": "/pxl-template/footer-ai-saas/",
+      "slug": "pxl-template__footer-ai-saas.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__footer-ai-saas.json"
+    },
+    {
+      "path": "/pxl-template/footer-ai-software/",
+      "slug": "pxl-template__footer-ai-software.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__footer-ai-software.json"
+    },
+    {
+      "path": "/pxl-template/footer-ai-startup/",
+      "slug": "pxl-template__footer-ai-startup.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__footer-ai-startup.json"
+    },
+    {
+      "path": "/pxl-template/footer-ai-voice-generator/",
+      "slug": "pxl-template__footer-ai-voice-generator.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__footer-ai-voice-generator.json"
+    },
+    {
+      "path": "/pxl-template/footer-landing/",
+      "slug": "pxl-template__footer-landing.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__footer-landing.json"
+    },
+    {
+      "path": "/pxl-template/footer-main/",
+      "slug": "pxl-template__footer-main.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__footer-main.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-agency-onepage-sticky/",
+      "slug": "pxl-template__header-ai-agency-onepage-sticky.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-agency-onepage-sticky.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-agency-onepage/",
+      "slug": "pxl-template__header-ai-agency-onepage.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-agency-onepage.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-agency-sticky/",
+      "slug": "pxl-template__header-ai-agency-sticky.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-agency-sticky.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-agency/",
+      "slug": "pxl-template__header-ai-agency.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-agency.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-consulting-onepage-sticky/",
+      "slug": "pxl-template__header-ai-consulting-onepage-sticky.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-consulting-onepage-sticky.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-consulting-onepage/",
+      "slug": "pxl-template__header-ai-consulting-onepage.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-consulting-onepage.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-consulting-sticky/",
+      "slug": "pxl-template__header-ai-consulting-sticky.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-consulting-sticky.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-consulting/",
+      "slug": "pxl-template__header-ai-consulting.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-consulting.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-saas-onepage/",
+      "slug": "pxl-template__header-ai-saas-onepage.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-saas-onepage.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-saas-sticky-onepage/",
+      "slug": "pxl-template__header-ai-saas-sticky-onepage.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-saas-sticky-onepage.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-saas-sticky/",
+      "slug": "pxl-template__header-ai-saas-sticky.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-saas-sticky.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-saas/",
+      "slug": "pxl-template__header-ai-saas.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-saas.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-software-onepage/",
+      "slug": "pxl-template__header-ai-software-onepage.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-software-onepage.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-software-sticky-onepage/",
+      "slug": "pxl-template__header-ai-software-sticky-onepage.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-software-sticky-onepage.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-software-sticky/",
+      "slug": "pxl-template__header-ai-software-sticky.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-software-sticky.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-software/",
+      "slug": "pxl-template__header-ai-software.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-software.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-startup-onepage-sticky/",
+      "slug": "pxl-template__header-ai-startup-onepage-sticky.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-startup-onepage-sticky.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-startup-onepage/",
+      "slug": "pxl-template__header-ai-startup-onepage.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-startup-onepage.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-startup-sticky/",
+      "slug": "pxl-template__header-ai-startup-sticky.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-startup-sticky.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-startup/",
+      "slug": "pxl-template__header-ai-startup.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-startup.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-voice-generator-onepage/",
+      "slug": "pxl-template__header-ai-voice-generator-onepage.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-voice-generator-onepage.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-voice-generator-sticky-onepage/",
+      "slug": "pxl-template__header-ai-voice-generator-sticky-onepage.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-voice-generator-sticky-onepage.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-voice-generator-sticky/",
+      "slug": "pxl-template__header-ai-voice-generator-sticky.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-voice-generator-sticky.json"
+    },
+    {
+      "path": "/pxl-template/header-ai-voice-generator/",
+      "slug": "pxl-template__header-ai-voice-generator.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-ai-voice-generator.json"
+    },
+    {
+      "path": "/pxl-template/header-chatbot-onepage-sticky/",
+      "slug": "pxl-template__header-chatbot-onepage-sticky.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-chatbot-onepage-sticky.json"
+    },
+    {
+      "path": "/pxl-template/header-chatbot-sticky-2/",
+      "slug": "pxl-template__header-chatbot-sticky-2.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-chatbot-sticky-2.json"
+    },
+    {
+      "path": "/pxl-template/header-chatbot-sticky/",
+      "slug": "pxl-template__header-chatbot-sticky.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-chatbot-sticky.json"
+    },
+    {
+      "path": "/pxl-template/header-chatbot/",
+      "slug": "pxl-template__header-chatbot.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-chatbot.json"
+    },
+    {
+      "path": "/pxl-template/header-landing-sticky/",
+      "slug": "pxl-template__header-landing-sticky.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-landing-sticky.json"
+    },
+    {
+      "path": "/pxl-template/header-landing/",
+      "slug": "pxl-template__header-landing.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-landing.json"
+    },
+    {
+      "path": "/pxl-template/header-main-sticky/",
+      "slug": "pxl-template__header-main-sticky.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-main-sticky.json"
+    },
+    {
+      "path": "/pxl-template/header-main/",
+      "slug": "pxl-template__header-main.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__header-main.json"
+    },
+    {
+      "path": "/pxl-template/hidden-menu/",
+      "slug": "pxl-template__hidden-menu.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__hidden-menu.json"
+    },
+    {
+      "path": "/pxl-template/mega-menu/",
+      "slug": "pxl-template__mega-menu.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__mega-menu.json"
+    },
+    {
+      "path": "/pxl-template/page-title/",
+      "slug": "pxl-template__page-title.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__page-title.json"
+    },
+    {
+      "path": "/pxl-template/pricing-monthly/",
+      "slug": "pxl-template__pricing-monthly.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__pricing-monthly.json"
+    },
+    {
+      "path": "/pxl-template/pricing-yearly/",
+      "slug": "pxl-template__pricing-yearly.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__pricing-yearly.json"
+    },
+    {
+      "path": "/pxl-template/tab_video1/",
+      "slug": "pxl-template__tab_video1.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__tab_video1.json"
+    },
+    {
+      "path": "/pxl-template/tab_video2/",
+      "slug": "pxl-template__tab_video2.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__tab_video2.json"
+    },
+    {
+      "path": "/pxl-template/tab_video3/",
+      "slug": "pxl-template__tab_video3.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__tab_video3.json"
+    },
+    {
+      "path": "/pxl-template/tab_video4/",
+      "slug": "pxl-template__tab_video4.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__tab_video4.json"
+    },
+    {
+      "path": "/pxl-template/tab-e-commerce/",
+      "slug": "pxl-template__tab-e-commerce.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__tab-e-commerce.json"
+    },
+    {
+      "path": "/pxl-template/tab-key-benefit-h5/",
+      "slug": "pxl-template__tab-key-benefit-h5.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__tab-key-benefit-h5.json"
+    },
+    {
+      "path": "/pxl-template/tab-our-mission-h5/",
+      "slug": "pxl-template__tab-our-mission-h5.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__tab-our-mission-h5.json"
+    },
+    {
+      "path": "/pxl-template/tab-our-vision-h5/",
+      "slug": "pxl-template__tab-our-vision-h5.json",
+      "title": "Auregon – AI Agency & Technology",
+      "file": "pxl-template__tab-our-vision-h5.json"
+    },
+    {
+      "path": "/sample-page/",
+      "slug": "sample-page.json",
+      "title": "Sample Page – Auregon",
+      "file": "sample-page.json"
+    },
+    {
+      "path": "/service-category/cost-roi/",
+      "slug": "service-category__cost-roi.json",
+      "title": "Cost & ROI – Auregon",
+      "file": "service-category__cost-roi.json"
+    },
+    {
+      "path": "/service-category/implementation-integration/",
+      "slug": "service-category__implementation-integration.json",
+      "title": "Implementation & Integration – Auregon",
+      "file": "service-category__implementation-integration.json"
+    },
+    {
+      "path": "/service-category/scalability-future-growth/",
+      "slug": "service-category__scalability-future-growth.json",
+      "title": "Scalability & Future Growth – Auregon",
+      "file": "service-category__scalability-future-growth.json"
+    },
+    {
+      "path": "/service-category/security-compliance/",
+      "slug": "service-category__security-compliance.json",
+      "title": "Security & Compliance – Auregon",
+      "file": "service-category__security-compliance.json"
+    },
+    {
+      "path": "/service-category/support-optimization/",
+      "slug": "service-category__support-optimization.json",
+      "title": "Support & Optimization – Auregon",
+      "file": "service-category__support-optimization.json"
+    },
+    {
+      "path": "/service/advanced-ai-analytics-for-insights-2/",
+      "slug": "service__advanced-ai-analytics-for-insights-2.json",
+      "title": "Advanced AI Analytics for Insights – Auregon",
+      "file": "service__advanced-ai-analytics-for-insights-2.json"
+    },
+    {
+      "path": "/service/advanced-ai-analytics-for-insights/",
+      "slug": "service__advanced-ai-analytics-for-insights.json",
+      "title": "Generative AI Tools for Content – Auregon",
+      "file": "service__advanced-ai-analytics-for-insights.json"
+    },
+    {
+      "path": "/service/seamless-ai-integration-and-intelligent-automation/",
+      "slug": "service__seamless-ai-integration-and-intelligent-automation.json",
+      "title": "Seamless AI Integration and Intelligent Automation – Auregon",
+      "file": "service__seamless-ai-integration-and-intelligent-automation.json"
+    },
+    {
+      "path": "/service/strategic-ai-roadmap-development/",
+      "slug": "service__strategic-ai-roadmap-development.json",
+      "title": "Strategic AI Roadmap Development – Auregon",
+      "file": "service__strategic-ai-roadmap-development.json"
+    },
+    {
+      "path": "/service/tailored-ai-solutions-for-industry-challenges/",
+      "slug": "service__tailored-ai-solutions-for-industry-challenges.json",
+      "title": "Tailored AI Solutions for Industry Challenges – Auregon",
+      "file": "service__tailored-ai-solutions-for-industry-challenges.json"
+    },
+    {
+      "path": "/service/workflow-automation-made-smarter/",
+      "slug": "service__workflow-automation-made-smarter.json",
+      "title": "Workflow Automation Made Smarter – Auregon",
+      "file": "service__workflow-automation-made-smarter.json"
+    },
+    {
+      "path": "/shop/",
+      "slug": "shop.json",
+      "title": "Shop – Auregon",
+      "file": "shop.json"
+    },
+    {
+      "path": "/tag/3d-design/",
+      "slug": "tag__3d-design.json",
+      "title": "Auregon",
+      "file": "tag__3d-design.json"
+    },
+    {
+      "path": "/tag/architecture/",
+      "slug": "tag__architecture.json",
+      "title": "Auregon",
+      "file": "tag__architecture.json"
+    },
+    {
+      "path": "/tag/background/",
+      "slug": "tag__background.json",
+      "title": "Auregon",
+      "file": "tag__background.json"
+    },
+    {
+      "path": "/tag/characters/",
+      "slug": "tag__characters.json",
+      "title": "Auregon",
+      "file": "tag__characters.json"
+    },
+    {
+      "path": "/tag/cosmic/",
+      "slug": "tag__cosmic.json",
+      "title": "Auregon",
+      "file": "tag__cosmic.json"
+    },
+    {
+      "path": "/tag/graphic/",
+      "slug": "tag__graphic.json",
+      "title": "Auregon",
+      "file": "tag__graphic.json"
+    },
+    {
+      "path": "/tag/landscape/",
+      "slug": "tag__landscape.json",
+      "title": "Auregon",
+      "file": "tag__landscape.json"
+    },
+    {
+      "path": "/tag/portrait/",
+      "slug": "tag__portrait.json",
+      "title": "Auregon",
+      "file": "tag__portrait.json"
+    },
+    {
+      "path": "/team-single/",
+      "slug": "team-single.json",
+      "title": "Team single – Auregon",
+      "file": "team-single.json"
+    },
+    {
+      "path": "/testimonials/",
+      "slug": "testimonials.json",
+      "title": "Testimonials – Auregon",
+      "file": "testimonials.json"
+    },
+    {
+      "path": "/the-future-of-generative-ai-in-modern-global-business/",
+      "slug": "the-future-of-generative-ai-in-modern-global-business.json",
+      "title": "The Future of Generative AI in Modern Global Business – Auregon",
+      "file": "the-future-of-generative-ai-in-modern-global-business.json"
+    },
+    {
+      "path": "/the-role-of-artificial-intelligence-in-redefining/",
+      "slug": "the-role-of-artificial-intelligence-in-redefining.json",
+      "title": "The Role of Artificial Intelligence in Redefining – Auregon",
+      "file": "the-role-of-artificial-intelligence-in-redefining.json"
+    },
+    {
+      "path": "/top-5-challenges-in-ai-adoption-and-how-to-overcome-them/",
+      "slug": "top-5-challenges-in-ai-adoption-and-how-to-overcome-them.json",
+      "title": "Top 5 Challenges in AI Adoption — And How to Overcome Them – Auregon",
+      "file": "top-5-challenges-in-ai-adoption-and-how-to-overcome-them.json"
+    },
+    {
+      "path": "/unlocking-greater-business-value-with-ai-powered-consulting-services/",
+      "slug": "unlocking-greater-business-value-with-ai-powered-consulting-services.json",
+      "title": "Unlocking Greater Business Value with AI-Powered Consulting Services – Auregon",
+      "file": "unlocking-greater-business-value-with-ai-powered-consulting-services.json"
+    },
+    {
+      "path": "/wishlist/",
+      "slug": "wishlist.json",
+      "title": "Wishlist – Auregon",
+      "file": "wishlist.json"
+    }
+  ],
+  "mirroredAt": "2026-11-18T07:33:09.354Z"
+}

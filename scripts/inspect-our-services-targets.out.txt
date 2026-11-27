@@ -1,0 +1,125 @@
+banner heading: 
+near banner eee3e0e Our Services We design and deliver AI-driven platforms that automate workflows, enhance customer experiences, and unlock new growth opportun
+near banner ed0a794 Our Services
+near banner 086dff0 We design and deliver AI-driven platforms that automate workflows, enhance customer experiences, and unlock new growth opportunities.
+near banner ab135c0 Home Ai SaasOur Services
+
+=== feature icon boxes 0-3 ===
+0 title: Instant Auto Responses
+  desc html: null
+  full text: Instant Auto ResponsesWe deliver tailored marketing solutions designed to scale your brand and drive measurable results
+1 title: Smart Conversations
+  desc html: null
+  full text: Smart ConversationsDeliver AI-powered conversations that are natural, engaging, and tailored to meet customer needs effectively.
+2 title: Omnichannel Support
+  desc html: null
+  full text: Omnichannel SupportProvide seamless customer experiences across websites, social media, and messaging apps with one unified chatbot.
+3 title: Flexible Integrations
+  desc html: null
+  full text: Flexible IntegrationsEasily connect your chatbot with CRM, ERP, e-commerce, and other tools to streamline business operations
+
+=== services grid intro ===
+sg id 271ffeb
+0 span [ Services ]
+1 h1 Explore the World of AI:Insights, Trends and Innovations
+2 a Explore more
+3 a Strategic AI Roadmap Development
+4 a 
+5 a 
+6 a 
+7 a Strategic AI Roadmap Development
+8 a 
+9 a 
+10 a Seamless AI Integration and Intelligent Automation
+11 a 
+12 a 
+13 a 
+14 a Seamless AI Integration and Intelligent Automation
+15 a 
+
+=== unique service titles ===
+- Strategic AI Roadmap Development
+  href https://auregon.bravisthemes.com/service/strategic-ai-roadmap-development/
+  desc 
+  lis [
+  'Assess business needs and opportunities',
+  'Define achievable milestones',
+  'Align AI initiatives with long-term strategy'
+]
+  html snippet <div class="pxl-post-content"><div class="pxl-post-content-inner"><div class="pxl-post-icon-wrap"><div class="pxl-post--icon"> <img loading="lazy" decoding="async" width="31" height="30" src="https://auregon.bravisthemes.com/wp-content/uploads/2025/11/icon-service6.svg" class="attachment-full" alt=""></div></div><h4 class="pxl-post--title title-hover-line"><a href="https://auregon.bravisthemes.com
+- Seamless AI Integration and Intelligent Automation
+  href https://auregon.bravisthemes.com/service/seamless-ai-integration-and-intelligent-automation/
+  desc 
+  lis [
+  'Process automation',
+  'Data-driven decision-making',
+  'Smooth technology adoption'
+]
+  html snippet <div class="pxl-post-content"><div class="pxl-post-content-inner"><div class="pxl-post-icon-wrap"><div class="pxl-post--icon"> <img loading="lazy" decoding="async" width="35" height="36" src="https://auregon.bravisthemes.com/wp-content/uploads/2025/11/icon-service5.svg" class="attachment-full" alt=""></div></div><h4 class="pxl-post--title title-hover-line"><a href="https://auregon.bravisthemes.com
+- Tailored AI Solutions for Industry Challenges
+  href https://auregon.bravisthemes.com/service/tailored-ai-solutions-for-industry-challenges/
+  desc 
+  lis [
+  'Predictive Analytics for Smarter Decisions',
+  'Intelligent Chatbots for Engagement',
+  'AI-Powered Computer Vision & NLP'
+]
+  html snippet <div class="pxl-post-content"><div class="pxl-post-content-inner"><div class="pxl-post-icon-wrap"><div class="pxl-post--icon"> <img loading="lazy" decoding="async" width="41" height="40" src="https://auregon.bravisthemes.com/wp-content/uploads/2025/11/icon-service4.svg" class="attachment-full" alt=""></div></div><h4 class="pxl-post--title title-hover-line"><a href="https://auregon.bravisthemes.com
+- Workflow Automation Made Smarter
+  href https://auregon.bravisthemes.com/service/workflow-automation-made-smarter/
+  desc 
+  lis [
+  'Automates routine and repetitive business tasks',
+  'Minimizes human error while improving',
+  'Scales seamlessly across teams, departments'
+]
+  html snippet <div class="pxl-post-content"><div class="pxl-post-content-inner"><div class="pxl-post-icon-wrap"><div class="pxl-post--icon"> <img loading="lazy" decoding="async" width="31" height="30" src="https://auregon.bravisthemes.com/wp-content/uploads/2025/11/icon-service3.svg" class="attachment-full" alt=""></div></div><h4 class="pxl-post--title title-hover-line"><a href="https://auregon.bravisthemes.com
+- Advanced AI Analytics for Insights
+  href https://auregon.bravisthemes.com/service/advanced-ai-analytics-for-insights-2/
+  desc 
+  lis [
+  'Transforms raw data into actionable',
+  'Uses predictive modeling to forecast business',
+  'Enhances strategic decision-making acros'
+]
+  html snippet <div class="pxl-post-content"><div class="pxl-post-content-inner"><div class="pxl-post-icon-wrap"><div class="pxl-post--icon"> <img loading="lazy" decoding="async" width="32" height="29" src="https://auregon.bravisthemes.com/wp-content/uploads/2025/11/icon-service2.svg" class="attachment-full" alt=""></div></div><h4 class="pxl-post--title title-hover-line"><a href="https://auregon.bravisthemes.com
+- Generative AI Tools for Content
+  href https://auregon.bravisthemes.com/service/advanced-ai-analytics-for-insights/
+  desc 
+  lis [
+  'Automatically creates text and marketing content',
+  'Generates images and visual assets',
+  'Adapts output to brand style and audience'
+]
+  html snippet <div class="pxl-post-content"><div class="pxl-post-content-inner"><div class="pxl-post-icon-wrap"><div class="pxl-post--icon"> <img loading="lazy" decoding="async" width="29" height="29" src="https://auregon.bravisthemes.com/wp-content/uploads/2025/11/icon-service1.svg" class="attachment-full" alt=""></div></div><h4 class="pxl-post--title title-hover-line"><a href="https://auregon.bravisthemes.com
+
+=== pricing fields ===
+card 0 popular? 0
+  title: Basic
+  price: $ 4,200 / Monthly
+  desc: 
+  btn: Chosse this plan
+  features: []
+  node pxl-item--title => Basic
+  node pxl-item-description el-empty => Ideal for small businesses starting with AI-powered customer support.
+  node pxl-item--price => $ 4,200 / Monthly
+  node pxl-item--feature => Essential chatbot features for FAQs Up to 2,000 messages/month Basic analytics d
+card 1 popular? true
+  title: Preminum
+  price: $ 10,500 / Monthly
+  desc: 
+  btn: Chosse this plan
+  features: []
+  node pxl-item--title => Preminum
+  node pxl-item-description el-empty => Perfect for businesses needing advanced, multi channel chatbot automation.
+  node pxl-item--price => $ 10,500 / Monthly
+  node pxl-item--feature => All Basic features included Smart AI chatbot with NLP & automation Up to 20,000 
+
+=== only pay section ===
+found 0 
+data-id undefined
+
+=== process heading ===
+01fe11d  AI Strategy Building
+0 [ How we work ]
+1 AI Strategy Building
